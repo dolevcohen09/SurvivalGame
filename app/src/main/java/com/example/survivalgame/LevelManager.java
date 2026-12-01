@@ -33,9 +33,7 @@ public class LevelManager {
 
 
 
-    public int getLevel() {
-        return level;
-    }
+    public int getLevel() {return level;}
 
     public void nextLevel() {
         level++;
